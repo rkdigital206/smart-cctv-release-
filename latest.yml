@@ -1,8 +1,8 @@
-version: 1.4.0
+version: 1.4.1
 files:
-  - url: SmartCCTV-Setup-1.4.0.exe
-    sha512: w7iwyHOxF6aOH2AK2Xoh1rOXr/bwLviZFhpMw/P1c59ti0B3BWYrckKDIHGjvfzxJPUAKiL04vCmq9RR8DoJ/A==
-    size: 97682030
-path: SmartCCTV-Setup-1.4.0.exe
-sha512: w7iwyHOxF6aOH2AK2Xoh1rOXr/bwLviZFhpMw/P1c59ti0B3BWYrckKDIHGjvfzxJPUAKiL04vCmq9RR8DoJ/A==
-releaseDate: '2026-12-27T14:28:22.737Z'
+  - url: SmartCCTV-Setup-1.4.1.exe
+    sha512: byRpqzoCiw0mqHPOAXMKUhfzSmvqxN1v50JzeCDYEOL/ECNafs1ErphLv7DaRUygOMtx+Erln36l9/sBFOlOfw==
+    size: 97682167
+path: SmartCCTV-Setup-1.4.1.exe
+sha512: byRpqzoCiw0mqHPOAXMKUhfzSmvqxN1v50JzeCDYEOL/ECNafs1ErphLv7DaRUygOMtx+Erln36l9/sBFOlOfw==
+releaseDate: '2026-12-27T14:46:49.630Z'
